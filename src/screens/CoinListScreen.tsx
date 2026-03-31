@@ -42,7 +42,7 @@ const coins: Coin[] = data?.pages.flat() ?? [];
       renderItem={({ item }) => (
         <CoinItem
           coin={item}
-          onPress={() => navigation.navigate('Detail', { id: item.id })}
+          onPress={() => navigation.navigate('CoinDetailScreen', { id: item.id })}
         />
       )}
     />

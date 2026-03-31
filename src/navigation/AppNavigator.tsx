@@ -1,5 +1,5 @@
 import { createStackNavigator } from '@react-navigation/stack';
-import CoinDetailScreen from '../screens/CoinListScreen';
+import CoinDetailScreen from '../screens/CoinDetailScreen';
 import CoinListScreen from '../screens/CoinListScreen';
 
 const Stack = createStackNavigator();
